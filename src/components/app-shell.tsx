@@ -112,11 +112,11 @@ export function AppShell({
           {/* Sidebar drawer */}
           <aside
             className={cn(
-              "fixed inset-y-0 left-0 z-40 w-64 border-r border-border bg-card flex flex-col justify-between transition-transform md:static md:translate-x-0",
+              "fixed inset-y-0 left-0 z-40 w-64 shrink-0 border-r border-border bg-card flex flex-col justify-between transition-transform md:sticky md:top-0 md:h-screen md:translate-x-0",
               mobileOpen ? "translate-x-0" : "-translate-x-full"
             )}
           >
-            <div>
+            <div className="flex-1 overflow-y-auto">
               <div className="hidden md:flex items-center gap-3 px-5 py-5 border-b border-border/70">
                 <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md shadow-primary/20">
                   <Dumbbell className="h-5 w-5" />
